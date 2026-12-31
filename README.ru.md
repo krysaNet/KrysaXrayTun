@@ -50,5 +50,8 @@
 
 ## Лицензия и благодарности
 
-* Проект использует сетевое ядро [XTLS/Xray-core](https://github.com/XTLS/Xray-core), распространяемое под лицензией **MPL-2.0**.
-* Информация о лицензии **KrysaXrayTun** будет добавлена в файл `LICENSE`.
+* Проект **KrysaXrayTun** распространяется под лицензией [Mozilla Public License 2.0 (MPL-2.0)](LICENSE).
+* **Используемые сторонние компоненты:**
+    * [XTLS/Xray-core](https://github.com) — сетевое ядро для туннелирования и маршрутизации трафика (**MPL-2.0**).
+    * [heiher/hev-socks5-tunnel](https://github.com) — реализация проксирования TUN-интерфейса через SOCKS5 (**MIT**).
+    * [Qt Framework](https://qt.io) — кроссплатформенный фреймворк пользовательского интерфейса (**LGPLv3**).

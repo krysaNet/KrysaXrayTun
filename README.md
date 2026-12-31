@@ -50,5 +50,8 @@ This repository hosts the complete source code of the application (C++23, QML, a
 
 ## License & Credits
 
-* This project uses the [XTLS/Xray-core](https://github.com) network engine, distributed under the **MPL-2.0** license.
-* License details for **KrysaXrayTun** will be provided in the `LICENSE` file.
+* **KrysaXrayTun** is licensed under the [Mozilla Public License 2.0 (MPL-2.0)](LICENSE).
+* **Third-party components:**
+    * [XTLS/Xray-core](https://github.com) — core tunneling and routing engine (**MPL-2.0**).
+    * [heiher/hev-socks5-tunnel](https://github.com) — TUN-to-SOCKS5 network interface implementation (**MIT**).
+    * [Qt Framework](https://qt.io) — cross-platform UI framework (**LGPLv3**).
