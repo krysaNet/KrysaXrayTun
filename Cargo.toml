@@ -1,0 +1,16 @@
+[package]
+name = "krysa_backend"
+version = "0.1.0"
+edition = "2021"
+
+[lib]
+name = "krysa_backend"
+crate-type = ["staticlib"]
+
+[dependencies]
+cxx = "1.0"
+cxx-qt = "0.10"
+cxx-qt-lib = { version = "0.10", features = ["qt_full"] }
+
+[build-dependencies]
+cxx-qt-build = "0.10"
