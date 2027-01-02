@@ -1,16 +1,10 @@
 # Created by https://www.toptal.com/developers/gitignore/api/c++,rust,qt,qml,jetbrains,visualstudio,qtcreator
 # Edit at https://www.toptal.com/developers/gitignore?templates=c++,rust,qt,qml,jetbrains,visualstudio,qtcreator
 
-# becaude of .cargo/config.toml containing path to Qt
-.cargo/
-
-# also settings
-.qmlls.ini
-
 # also edited by krysaNet
 
 
-# becaude of .cargo/config.toml containing path to Qt
+# because of .cargo/config.toml containing path to Qt
 .cargo/
 
 # also settings
