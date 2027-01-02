@@ -1,11 +1,11 @@
 [package]
-name = "KrysaXrayTun"
+name = "krysa_backend"
 version = "0.1.0"
 edition = "2021"
 
 [lib]
+name = "krysa_backend"
 crate-type = ["staticlib"]
-name = "KrysaXrayTun"
 
 [dependencies]
 cxx = "1.0"

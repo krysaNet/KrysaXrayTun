@@ -17,6 +17,11 @@ set(CMAKE_PREFIX_PATH "C:/Qt/6.8.3/msvc2022_64")
 
 find_package(Qt6 REQUIRED COMPONENTS Core Gui Qml Quick QuickControls2)
 
+if(MSVC)
+    set_property(TARGET Qt6::Core Qt6::Gui Qt6::Qml Qt6::QuickControls2
+            PROPERTY MAP_IMPORTED_CONFIG_DEBUG "RELEASE")
+endif()
+
 # --- Подключение CXX-Qt (через FetchContent) ---
 include(FetchContent)
 FetchContent_Declare(
@@ -29,21 +34,21 @@ FetchContent_MakeAvailable(CxxQt)
 # --- Импорт Rust-крейта и QML-модуля ---
 cxx_qt_import_crate(
         MANIFEST_PATH ${CMAKE_CURRENT_SOURCE_DIR}/Cargo.toml
-        CRATES KrysaXrayTun
+        CRATES krysa_backend
         LOCKED
         QT_MODULES Qt::Core Qt::Gui Qt::Qml Qt::QuickControls2
 )
 
 cxx_qt_import_qml_module(
-        KrysaXrayTun_qml_module
+        krysa_qml_module
         URI "org.example.myapp"
-        SOURCE_CRATE KrysaXrayTun
+        SOURCE_CRATE krysa_backend
 )
 
 add_executable(KrysaXrayTunApp cpp/main.cpp)
 
 target_link_libraries(KrysaXrayTunApp PRIVATE
-        KrysaXrayTun_qml_module
+        krysa_qml_module
         Qt6::Core
         Qt6::Gui
         Qt6::Qml
